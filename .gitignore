@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+FalV.zip
+MingLing.zip
+*.pem
+*.key
+.DS_Store
