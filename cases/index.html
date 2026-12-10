@@ -3,88 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>法條裡的迷路現場｜台灣法規稽核工作台</title>
-<meta name="description" content="從孩子上學到住家門口鋪路，讀四個法規裡確實對不上的地方，也猜猜哪個看似出錯的例子其實讀得通。">
-<meta property="og:title" content="法條裡的迷路現場｜台灣法規稽核工作台">
-<meta property="og:description" content="照著法律去翻下一條，結果翻不到？四個跟生活有關的故事，每篇都能對照官方原文。">
+<title>這個案子，幾位法官審？｜台灣法規稽核工作台</title>
+<meta name="description" content="一名男子拿別人的提款卡領了十五萬元。從高雄地院的一份判決，看法條裡的舊號碼怎麼進了法庭。">
+<meta property="og:title" content="這個案子，幾位法官審？">
+<meta property="og:description" content="高雄地院的一份洗錢案判決，記下了一個舊條號在法庭裡怎麼被處理。">
 <style>
-:root{--ink:#172f32;--muted:#475d5b;--teal:#075f59;--paper:#faf7ef;--rule:#c6cec3;--accent:#ac4129;--serif:Georgia,"Noto Serif TC","Songti TC","PMingLiU",serif}
-*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.85 system-ui,"Noto Sans TC",sans-serif;overflow-wrap:anywhere}
-a{color:var(--teal);text-underline-offset:.22em;text-decoration-thickness:.08em}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d27920;outline-offset:3px}
-header{background:#163d3e;color:#fff}.bar,main,footer{max-width:64rem;margin:auto;padding:0 6%}.bar{min-height:3.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.93rem}.bar a{color:inherit}.bar strong{letter-spacing:.07em}
-.hero{padding:clamp(2.6rem,7vw,5rem) 0 1.5rem;border-bottom:4px double var(--ink)}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.35;text-wrap:balance}h1{font-size:clamp(2.25rem,6vw,4.2rem);letter-spacing:-.045em}.lead{margin:1rem 0;max-width:39em}.meta{font-size:.84rem;color:var(--muted)}
-.menu{display:flex;gap:.45rem 1.3rem;align-items:center;flex-wrap:wrap;padding:1rem 0}.menu a,summary,.perma{min-height:44px;display:inline-flex;align-items:center}.menu a{font-weight:650}.menu button{border:0;background:var(--ink);color:white;border-radius:2rem;font:inherit;font-size:.94rem;min-height:44px;padding:.45rem 1rem;cursor:pointer}
-.story{border-top:1px solid var(--rule);padding:clamp(1.7rem,4vw,3.2rem) 0;display:grid;grid-template-columns:9rem minmax(0,1fr);gap:2rem}.story h2{font-size:clamp(1.55rem,3.6vw,2.4rem);letter-spacing:-.035em;margin-bottom:1rem}
-.topic{border-top:3px solid var(--accent);align-self:start;color:var(--accent);padding-top:.5rem;font-size:.95rem;font-weight:750}.story p+p{margin-top:.7rem}
-.trail{background:#eaf0e8;border-left:3px solid var(--teal);margin:1.2rem 0;padding:.75rem 1.05rem;color:#194d48}.trail b{display:block;font-size:.82rem;letter-spacing:.08em}.trail strong{font-family:var(--serif);font-size:1.2rem}
-details{margin-top:.7rem}summary{cursor:pointer;color:var(--teal);font-weight:650;list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:'＋';margin-right:.4em}details[open]>summary::before{content:'−'}.evidence{padding:.75rem 1rem 1rem;border:1px solid var(--rule);font-size:.97rem}.sources{display:flex;gap:.3rem 1rem;flex-wrap:wrap;margin-top:.6rem}.sources a{padding:.25rem 0}.perma{font-size:.84rem;color:var(--muted)}
-.quiz{margin:0 0 2rem;padding:1.5rem clamp(1.1rem,4vw,2.5rem);background:#f1e8d7;border-radius:.5rem}.quiz h2{font-size:1.65rem}.quiz p{margin-top:.7rem}footer{padding-top:1.1rem;padding-bottom:2.5rem;border-top:1px solid var(--rule);font-size:.9rem;color:var(--muted)}
-@media(max-width:650px){.bar,main,footer{padding-left:5%;padding-right:5%}.story{grid-template-columns:1fr;gap:.6rem}.topic{justify-self:start}.story h2{margin-bottom:.65rem}.hero{padding-top:2.4rem}.menu{gap:.1rem 1rem}.bar{font-size:.85rem}body{font-size:1rem}}
+:root{color-scheme:light;--paper:#faf7ef;--ink:#142f31;--green:#105d51;--faint:#536562;--line:#becbc3;--serif:"Noto Serif TC","Songti TC","PMingLiU",serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.85 system-ui,sans-serif}a{color:var(--green);text-underline-offset:.22em}a:focus-visible,summary:focus-visible{outline:3px solid #bd580e;outline-offset:3px}h1,h2,p,blockquote{margin:0}header,footer{background:#133c3d;color:white}header>div,footer>div,main{max-width:49rem;padding:0 clamp(1rem,4vw,2.5rem);margin:auto}header>div{min-height:3.4rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}header a,footer a{color:inherit}header a,footer a,summary,.links a{display:inline-flex;align-items:center;min-height:44px}header,footer{font-size:.93rem}
+article{padding:clamp(2rem,6vw,4rem) 0 2rem}.dateline{color:var(--green);font-size:.93rem;font-weight:700}h1,h2,blockquote{font-family:var(--serif)}h1{font-size:clamp(2.25rem,6vw,3.9rem);line-height:1.22;letter-spacing:-.04em;text-wrap:balance;margin:.55rem 0 1.2rem}.lead{font-size:clamp(1.08rem,2.3vw,1.3rem);line-height:1.7}h2{font-size:1.48rem;line-height:1.5;margin:1.5rem 0 .45rem}p+p{margin-top:.65rem}blockquote{border-left:.22rem solid var(--green);background:#e7eee5;padding:1rem 1.2rem;font-size:1.35rem;margin:1.2rem 0 .5rem}blockquote cite{display:block;font:normal .86rem/1.6 system-ui,sans-serif;color:var(--faint);margin-top:.35rem}
+details{border-top:1px solid var(--line)}summary{width:100%;padding:.65rem 0;gap:1rem;justify-content:space-between;font-weight:650;color:var(--green);cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:'＋';flex:none}details[open]>summary::after{content:'−'}.body{padding:0 0 1rem}.links{display:flex;flex-wrap:wrap;gap:0 1.1rem;font-size:.95rem}.notes{padding:1.2rem 0 2.5rem;border-top:3px double var(--ink)}.notes h2{margin-top:0}.notes>p{color:var(--faint);margin:.3rem 0 1rem}.bonus{margin-top:1.2rem}footer>div{padding-block:1rem}footer p{font-size:.84rem}.source{font-size:.93rem}.record{color:var(--faint);font-size:.88rem}
+@media(max-width:400px){body{font-size:1rem}.links{display:grid}}
 </style>
 </head>
 <body>
-<header><div class="bar"><strong>台灣法規稽核工作台</strong><a href="../">回工作台搜尋 ↗</a></div></header>
+<header><div><strong>台灣法規稽核工作台</strong><a href="../">回工作台</a></div></header>
 <main>
-<div class="hero">
-<h1>法條裡的迷路現場</h1>
-<p class="lead">有些法律會叫你「去看另一條」。如果照著翻，卻找到一條已刪除的規定，或一部二十多年前就廢止的法律，接下來怎麼讀？從四件生活裡的事說起。</p>
-<p class="meta">法規快照 2026 年 11 月 27 日 · 原文核對 2026 年 12 月 10 日</p>
-</div>
-<nav class="menu" aria-label="挑一篇讀"><button type="button" id="shuffle" hidden>隨機讀一篇 ↝</button><a href="#school">孩子上學</a><a href="#specimen">研究檢體</a><a href="#road">家門口鋪路</a><a href="#care">兒童安置</a><a href="#quiz">猜一題</a></nav>
-
-<article class="story" id="school"><div class="topic">孩子上學</div><div>
-<h2>孩子一定要上學，為什麼照著法條卻查到「誰管教育」？</h2>
-<p>假設你收到孩子的入學通知，想知道六歲到十五歲的孩子為什麼要接受國民教育。翻開《強迫入學條例》，第一條很乾脆地告訴你：依據就在《國民教育法》第 2 條第 2 項。</p>
-<div class="trail"><b>照著條號找</b><strong>舊版第 2 條第 2 項 → 新版第 3 條</strong></div>
-<p>以前真的找得到。2016 年版的第 2 條分兩段，第二段就談強迫入學。2023 年修法後，打開第 2 條，只看到教育部、直轄市和縣市政府分別負責什麼。要找入學規定，得往下讀第 3 條。</p>
-<p>所以，家長查通知、老師寫給家長的說明，都可能在同一處卡住。只要把兩版並排，就看得出是那行指路文字還停在舊位置。</p>
-<details><summary>對照新舊法條</summary><div class="evidence">先讀《強迫入學條例》第 1 條，再比較下列兩版《國民教育法》。新版第 3 條仍規定六歲至十五歲國民應受國民教育，強迫入學另以法律定之。
-<div class="sources"><a href="https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008928">強迫入學條例</a><a href="https://edu.law.moe.gov.tw/LawContentHistory.aspx?hid=2500">2016 年版國民教育法</a><a href="https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008927">新版國民教育法</a></div></div></details>
-<a class="perma" href="#school">這一篇的連結</a></div></article>
-
-<article class="story" id="specimen"><div class="topic">研究檢體</div><div>
-<h2>罰鍰寫了 20 萬到 100 萬，違反哪一條卻翻不到</h2>
-<p>如果研究團隊邀請你提供血液做研究，你可能想知道：檢體能怎麼採、怎麼用？《人體生物資料庫管理條例》第 25 條有一段專談非以人口群或特定群體為基礎的研究。它列出了罰鍰，也寫明要看同一部法的第 29 條。</p>
-<div class="trail"><b>翻到被引用的地方</b><strong>第 25 條指向第 29 條 → 第 29 條只剩「刪除」</strong></div>
-<p>對研究參與者來說，金額很醒目，但自己最想知道的那條界線，卻沒辦法順著這段文字讀出來。研究團隊要確認採集規則、主管機關要說明個案的裁罰依據，都還得核對行為發生的時間及當時適用的其他規定。</p>
-<details><summary>看罰則與刪除紀錄</summary><div class="evidence">查看第 25 條第 2 項，以及同法第 29 條。第 29 條在 2012 年公布刪除。本例核對的是這一處條文連結。某件研究能否裁罰，還需要該案事實與適用法規。
-<div class="sources"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020164">條例全文及兩個條號</a><a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020164">條例修正沿革</a></div></div></details>
-<a class="perma" href="#specimen">這一篇的連結</a></div></article>
-
-<article class="story" id="road"><div class="topic">家門口鋪路</div><div>
-<h2>路底下能鋪什麼？查材料標準，遇上舊條號</h2>
-<p>住家門口在鋪路。假如工程採用來自污水處理廠的再利用材料，居民想知道「這些材料能用在哪裡？品質要怎麼把關？」承包商和監工也得知道該翻哪一份標準。</p>
-<div class="trail"><b>同一種用途，兩個位置</b><strong>舊辦法第 15 條之 1 → 修正後可對照第 18 條</strong></div>
-<p>專管污水處理廠再利用的辦法，第 5 條叫讀者參照舊環保署辦法。後者改了名稱，也改了編排。照舊條號找不到，改從「鋪面工程」這個用途找，才會在環境部辦法第 18 條看到相關材料及附件一的地點、品質要求。</p>
-<p>這會影響的是怎麼核對工程文件：只有舊條號時，居民很難知道該拿哪份標準對照。要判斷某段路用料是否合格，仍要看那項工程實際用的材料、檢測資料和適用版本。</p>
-<details><summary>對照工程用途與品質標準</summary><div class="evidence">比對來源第 5 條與目標第 18 條第 1 項，兩處都列出鋪面基層、底層用的粒料。這個共同用途是追查線索，個案仍須核對兩版要求。
-<div class="sources"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070237">污水處理廠辦法第 5 條</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=O0050082">環境部辦法第 18 條及附件</a></div></div></details>
-<a class="perma" href="#road">這一篇的連結</a></div></article>
-
-<article class="story" id="care"><div class="topic">兒童安置</div><div>
-<h2>孩子滿三歲後誰來照顧？申請指引寫著一部已廢止的法</h2>
-<p>一位在戒治所接受戒治的媽媽，獲准帶年幼的孩子一起生活。孩子滿三歲後，如果沒有合適的人接手照顧，條例允許延期六個月。延期屆滿仍無人能接手時，媽媽或戒治所可以申請安置或輔助。</p>
-<div class="trail"><b>家屬沿著條文找協助</b><strong>《戒治處分執行條例》第 6 條 → 2004 年廢止的《兒童福利法》</strong></div>
-<p>對家屬來說，急著知道的是下一步可以找誰幫忙。《戒治處分執行條例》卻仍把人帶到舊法第 17 條。現行《兒童及少年福利與權益保障法》第 62 條也談家庭遭逢重大變故時，向地方主管機關申請安置或輔助。這提供了繼續查詢的方向。社工與主管機關仍須依家庭情況確認合適的程序。</p>
-<details><summary>看申請條文與廢止公報</summary><div class="evidence">法務部刊載的第 6 條仍寫著舊法名稱。總統府公報可查到《兒童福利法》的廢止日期。以上對照無法證明有家庭因此被拒絕安置。
-<div class="sources"><a href="https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001498">戒治處分執行條例</a><a href="https://www.president.gov.tw/Page/294/35966">2004 年廢止公報</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001">兒少權法第 62 條</a></div></div></details>
-<a class="perma" href="#care">這一篇的連結</a></div></article>
-
-<aside class="quiz" id="quiz"><h2>猜一題：法條寫了「應應」，多打一個字嗎？</h2>
-<p>基金業者向特定人私募基金，有條規定寫著「應應募人之請求」。如果你是校對的人，會圈掉哪一個「應」？</p>
-<details><summary>看看怎麼斷句</summary><div><p>兩個都留。試著讀成「應／應募人之請求」：「應募人」是參加認購的人。整句的意思是，對方提出請求時，業者有義務提供投資說明書。電腦很會找重複的字，這一次卻是讀懂句子的人抓到了誤報。</p><div class="sources"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400121">證券投資信託及顧問法第 15 條</a></div></div></details></aside>
-</main>
-<footer>本頁選自已核對原文的研究案例。生活情境用來說明查法時可能遇到的困難。實際處分、權益受損或材料不合格，仍需個案證據。法律效果尚待獨立專家複核。<br><a href="../">回到法規稽核工作台</a></footer>
+<article id="court">
+<p class="dateline">高雄地方法院 · 2025 年 4 月 15 日</p>
+<h1>這個案子，<br>幾位法官審？</h1>
+<p class="lead">一名男子拿著別人給他的提款卡，在高雄一間超商分三次領走十五萬元。他說對方要介紹工作，叫他代領工程款。案子進了法院，判決書先回答了一個問題：為什麼審他的是一位法官？</p>
+<h2>誰來審，為什麼要翻舊法？</h2>
+<p>有些刑事案件由三位法官一起決定，有些可以由一位法官審理。法律列出哪些案件可以一個人審時，用了另一部法律裡的條號。後來那部法律改了編號，名單上卻還寫著舊號碼。</p>
+<p>高雄地院在判決開頭說明，名單上的號碼要回到當初修法時讀。它指的是當時的兩種洗錢罪。法院據此認定，這件案子由一位法官審理。</p>
+<blockquote>「是本案仍屬獨任案件」<cite>高雄地院 113 年度金訴字第 1043 號，判決理由第一段</cite></blockquote>
+<h2>這對當事人有什麼差別？</h2>
+<p>對站在法庭上的人，差別是誰來決定他有沒有罪。這件案子由一位法官作出一審判決，判了八個月，扣案的十五萬元沒收。法院另用好幾頁檢查提款紀錄、被告的說法和款項來源，才說明為什麼判他有罪。這份判決能證實舊條號需要解釋，無從得知換三位法官會不會判得不同。</p>
+<p class="source"><a href="https://judgment.judicial.gov.tw/FILES/KSDM/113%2C%E9%87%91%E8%A8%B4%2C1043%2C20250415%2C1.pdf#page=1">讀判決第一頁（PDF）</a></p>
+<details><summary>工作台抓到的，和這個案子有什麼關係？</summary>
+<div class="body"><p>同一張案件名單裡，判決談的是第七款：舊《洗錢防制法》第 14、15 條。工作台標出的是下一款：收集他人帳戶的罪原在第 15 條之 1，修法後移到第 21 條。兩處在司法院的修正草案裡都有新舊對照。</p>
+<p>這份判決讓人看到法官怎麼處理相鄰的一處舊條號。至於工作台標出的第八款，目前這份資料只能證實條號移動。</p>
+<div class="links"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001">刑事訴訟法第 284 條之 1</a><a href="https://www.judicial.gov.tw/Public/lawprogress/Passed/202509/刑事訴訟法部分條文修正草案總說明及條文對照表.pdf#page=10">司法院草案對照表（PDF）</a><a href="https://github.com/chee7n2023-ux/taiwan-law-audit/blob/8d9c7541dc5c4ef556b683137d6b12bae742d6d5/baseline/reviewed_examples.csv">研究紀錄 TW-00019</a></div></div></details>
+</article>
+<section class="notes" aria-labelledby="other"><h2 id="other">原來四個例子，查到了什麼？</h2>
+<p>這四筆都能在官方原文裡對照。本次查找尚未找到當事人因這四處文字而多繳錢、被拒絕服務或延誤辦事的紀錄。</p>
+<details id="school"><summary>孩子上學：照著第一條，會翻到哪裡？</summary><div class="body"><p>《強迫入學條例》開頭指向《國民教育法》第 2 條第 2 項。舊版那裡確實寫著強迫入學。打開新版，第 2 條在講誰主管教育；往下翻到第 3 條，才看得到六歲至十五歲應受國民教育的規定。</p><div class="links"><a href="https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008928">條例開頭</a><a href="https://edu.law.moe.gov.tw/LawContentHistory.aspx?hid=2500">舊版第 2 條</a><a href="https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008927">新版第 3 條</a></div></div></details>
+<details id="specimen"><summary>研究用檢體：罰二十萬的理由去哪了？</summary><div class="body"><p>《人體生物資料庫管理條例》第 25 條第 2 項說，特定研究若違反第 29 條採集或使用檢體，可罰二十萬到一百萬元。現在翻到第 29 條，只看得到「刪除」。這個金額是條文寫的罰鍰範圍，手上的資料只有法條，沒有罰單。</p><div class="links"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020164">對照第 25 與第 29 條</a><a href="https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020164">查刪除紀錄</a></div></div></details>
+<details id="road"><summary>鋪路用料：施工標準搬到哪裡了？</summary><div class="body"><p>查污水處理廠的再利用材料能不能鋪在路面底下，有一條規定叫人看舊辦法第 15 條之 1。今天要對照這種用途與材料標準，可從環境部辦法第 18 條及附件一查起。判斷某條路用料有沒有問題，還得拿到那項工程的材料和檢測紀錄。</p><div class="links"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070237">指向舊條號的第 5 條</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=O0050082">現行辦法及附件</a></div></div></details>
+<details id="care"><summary>孩子在戒治所滿三歲，之後誰來照顧？</summary><div class="body"><p>如果媽媽在戒治所，孩子滿三歲、無人可接手照顧，延期六個月後仍無人可接，《戒治處分執行條例》寫明可申請安置或輔助。但它叫人去看的《兒童福利法》，早在 2004 年就廢止了。現行兒少權法第 62 條有申請安置的相關規定，個案適用仍要看家庭情況。</p><div class="links"><a href="https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL001498">戒治條例第 6 條</a><a href="https://www.president.gov.tw/Page/294/35966">舊法廢止公報</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050001">兒少權法第 62 條</a></div></div></details>
+<details class="bonus" id="quiz"><summary>猜一題：「應應募人之請求」多打一個字嗎？</summary><div class="body"><p>兩個都要留。「應募人」是參加認購的人。有人提出請求，基金業者就有義務給他投資說明書。連著唸看似重複，斷成「應／應募人之請求」就讀得通。</p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400121">讀第 15 條原句</a></div></details>
+</section></main>
+<footer><div><a href="../">回工作台查法規</a><p>研究快照 2026.11.27 · 本頁核對 2026.12.10 · 法律效果尚待獨立法律專家複核</p></div></footer>
 <script>
-const button = document.getElementById('shuffle');
-const stories = Array.from(document.querySelectorAll('.story'));
-button.hidden = false;
-button.addEventListener('click', () => {
-  const options = stories.filter(story => '#' + story.id !== location.hash);
-  const selected = options[Math.floor(Math.random() * options.length)];
-  location.hash = selected.id;
-  selected.tabIndex = -1;
-  selected.focus({preventScroll: true});
-});
+function openLinkedNote() {
+  const note = document.getElementById(location.hash.slice(1));
+  if (note instanceof HTMLDetailsElement) note.open = true;
+}
+openLinkedNote();
+window.addEventListener('hashchange', openLinkedNote);
 </script>
 </body></html>
