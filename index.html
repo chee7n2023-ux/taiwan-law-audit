@@ -1,4 +1,0 @@
----
-layout: null
----
-{% capture workbench %}{% include workbench.html %}{% endcapture %}{{ workbench | replace_first: '</style>', '@media (max-width: 640px) { main, article, details { min-width: 0; } main { overflow-wrap: anywhere; } }</style>' }}
