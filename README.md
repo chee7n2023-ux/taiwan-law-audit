@@ -75,3 +75,7 @@ python -m unittest -v test_v02
 ## 授權與免責
 
 專案原創程式碼採 MIT 授權；引用政府資料保留原來源與適用授權（見 [SOURCES.md](SOURCES.md)）。研究用途，非官方錯誤清單、法律意見或個案適用判斷。歡迎透過 Issue 提供官方證據、反例或修正建議；請勿提交個人敏感資料。
+
+## 開發與封存紀錄
+
+[專案歷史與決策](docs/PROJECT_HISTORY.md) · [後續研發路線圖](docs/ROADMAP.md) · [封存版本清單](docs/ARCHIVE_MANIFEST.json)
