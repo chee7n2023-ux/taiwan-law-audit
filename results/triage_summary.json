@@ -1,0 +1,12 @@
+{
+  "reference_historical_or_pending": 92,
+  "deletion_event_found": 62,
+  "reference_exception_context": 20,
+  "reference_explicit_review": 266,
+  "reference_scope_unresolved": 16,
+  "observation_past_date_cutoff_or_deadline": 307,
+  "observation_secondary_observation": 309,
+  "observation_normal_word_boundary": 25,
+  "observation_explicit_past_action_deadline": 54,
+  "observation_possible_typo": 12
+}

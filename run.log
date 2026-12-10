@@ -1,0 +1,61 @@
+{
+  "snapshot": "2026-11-27",
+  "input_sha256": {
+    "FalV.zip": "b4b409fe84736cdc187a9ac3ed25605b5e93a8d72f90ba063d29b5950f223cbf",
+    "MingLing.zip": "081898205d72487aa9ab6b57e3115a82e9155a77d4fc18457f9f2f81d2f624b7"
+  },
+  "law_count": 11809,
+  "record_count": 222172,
+  "historical_name_pairs": 1870,
+  "historical_name_events": 1871,
+  "counts": {
+    "laws_with_initial_publication": 8103,
+    "scanned_records": 162392,
+    "nondeleted_records": 159222,
+    "explicit_refs": 60233,
+    "refs_shorthand": 22505,
+    "refs_named": 15137,
+    "refs_local": 22429,
+    "paragraph_checks": 13352,
+    "refs_historical_title": 162,
+    "range_interior_refs": 5026,
+    "ambiguous_named_refs": 53,
+    "unresolved_shorthand": 516,
+    "ambiguous_shorthand_refs": 41
+  },
+  "candidate_total": 394,
+  "distinct_candidate_source_records": 305,
+  "candidate_types": {
+    "repealed_law_bare": 55,
+    "repealed_law_article": 191,
+    "missing_article": 58,
+    "deleted_article": 71,
+    "self_deleted_article": 13,
+    "self_missing_article": 6
+  },
+  "candidate_priority": {
+    "C": 92,
+    "A": 165,
+    "B": 137
+  },
+  "candidate_nature": {
+    "憲法": 1,
+    "法律": 155,
+    "命令": 238
+  },
+  "baseline_count": 352,
+  "retained": 352,
+  "new": 42,
+  "baseline_not_reproduced": 0,
+  "observation_total": 707,
+  "observation_types": {
+    "past_absolute_deadline": 266,
+    "historical_title_reference": 167,
+    "range_contains_deleted": 94,
+    "paragraph_layout_mismatch": 48,
+    "repeated_function_word": 37,
+    "deadline_before_initial_publication": 95
+  },
+  "reference_rows": 65259,
+  "ambiguous_rows": 53
+}
