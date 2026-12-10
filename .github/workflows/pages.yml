@@ -25,8 +25,12 @@ jobs:
           source = Path("Taiwan-Law-Audit.html").read_bytes()
           assert source.count(b"</style>") == 1
           style = b"@media (max-width: 640px) { main, article, details { min-width: 0; } main { overflow-wrap: anywhere; } }"
-          Path("site/index.html").write_bytes(source.replace(b"</style>", style + b"</style>"))
+          homepage = source.replace(b"</style>", style + b"</style>")
+          assert homepage.count(b"</header>") == 1
+          link = '<a href="cases/" style="display:inline-flex;align-items:center;min-height:44px;color:#fff;text-underline-offset:.25em">讀生活案例：法條裡的迷路現場 →</a>'
+          Path("site/index.html").write_bytes(homepage.replace(b"</header>", link.encode() + b"</header>"))
           PY
+          cp -r cases site/cases
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
