@@ -1,0 +1,11 @@
+test_article_parsing (test_audit.AuditTests.test_article_parsing) ... ok
+test_dates (test_audit.AuditTests.test_dates) ... ok
+test_deleted (test_audit.AuditTests.test_deleted) ... ok
+test_nested_title (test_audit.AuditTests.test_nested_title) ... ok
+test_numbers (test_audit.AuditTests.test_numbers) ... ok
+test_snapshot (test_audit.AuditTests.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
