@@ -1,5 +1,7 @@
 # Taiwan Law Audit｜台灣中央法規自動稽核
 
+開發分支的母法授權稽核已提供[方法、核對案例與重現指令](docs/ENABLING_LAW.md)及[105 筆待複核關係](results/enabling-law/candidates.csv)。
+
 **v0.3.0 法規稽核工作台已加入。** 開啟 `Taiwan-Law-Audit.html` 使用五項工具；完整操作、驗證與限制見 [WORKBENCH.md](WORKBENCH.md)。以下保留 v0.2 的研究基準。
 
 [English](README_EN.md) · [研究報告](REPORT.md) · [方法與限制](docs/METHODOLOGY.md) · [重現流程](REPRODUCE.md) · [資料來源](SOURCES.md)

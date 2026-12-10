@@ -1,0 +1,31 @@
+{
+  "rule_version": "explicit-basis-v1",
+  "snapshot": "2026-11-27",
+  "input_sha256": {
+    "FalV.zip": "b4b409fe84736cdc187a9ac3ed25605b5e93a8d72f90ba063d29b5950f223cbf",
+    "MingLing.zip": "081898205d72487aa9ab6b57e3115a82e9155a77d4fc18457f9f2f81d2f624b7"
+  },
+  "counts": {
+    "application_by_reference": 112,
+    "declaration_sentences": 5906,
+    "non_statute_basis_edges": 26,
+    "other_reference": 4968,
+    "source_orders": 7253
+  },
+  "basis_edges": 6567,
+  "orders_with_edges": 5668,
+  "review_edges": 105,
+  "review_orders": 103,
+  "review_reason_combinations": {
+    "deleted_article": 66,
+    "missing_article": 2,
+    "repealed_statute": 37
+  },
+  "review_tracks": {
+    "check_article_history": 4,
+    "check_effective_provisions": 61,
+    "check_repeal_and_transition": 37,
+    "check_source_time_clause": 3
+  },
+  "unparsed_declarations": 217
+}

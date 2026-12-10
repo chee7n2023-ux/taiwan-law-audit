@@ -1,5 +1,7 @@
 # Taiwan Law Audit
 
+The development branch adds a reproducible screen for explicit statutory enabling citations in administrative orders. See the [method and examples](docs/ENABLING_LAW.md) and [review queue](results/enabling-law/candidates.csv).
+
 [繁體中文](README.md) · [Methodology](docs/METHODOLOGY.md) · [Sources](SOURCES.md) · [Reproduction](REPRODUCE.md)
 
 An independent, reproducible Python research prototype for auditing cross-references and structural anomalies in Taiwan (Republic of China) central legislation. It does **not** claim to formalize the law in Lean or prove legal contradictions.

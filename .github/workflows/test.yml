@@ -14,3 +14,4 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python -m unittest -v test_v02 test_v03
+      - run: python -m unittest -v test_enabling_law
